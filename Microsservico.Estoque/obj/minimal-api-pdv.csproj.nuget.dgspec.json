@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/minimal-api-pdv.csproj": {}
+    "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/Microsservico.Estoque/minimal-api-pdv.csproj": {}
   },
   "projects": {
-    "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/minimal-api-pdv.csproj": {
+    "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/Microsservico.Estoque/minimal-api-pdv.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/minimal-api-pdv.csproj",
+        "projectUniqueName": "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/Microsservico.Estoque/minimal-api-pdv.csproj",
         "projectName": "minimal-api-pdv",
-        "projectPath": "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/minimal-api-pdv.csproj",
+        "projectPath": "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/Microsservico.Estoque/minimal-api-pdv.csproj",
         "packagesPath": "/home/vscode/.nuget/packages/",
-        "outputPath": "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/obj/",
+        "outputPath": "/workspaces/dotnet-node-mssql/Avanade/minimal-api-pdv/Microsservico.Estoque/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/vscode/.nuget/NuGet/NuGet.Config"
@@ -42,6 +42,28 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
