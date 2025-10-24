@@ -4,9 +4,9 @@ using Microsservico.Estoque.Dominio.Entidades;
 
 namespace MinimalApiPdv.Infraestrutura.Db;
 
-public class PdvDbContexto : DbContext
+public class PdvContexto : DbContext
 {
-    public PdvDbContexto(DbContextOptions<PdvDbContexto> options) : base(options)
+    public PdvContexto(DbContextOptions<PdvContexto> options) : base(options)
     {
 
     }

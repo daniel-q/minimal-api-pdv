@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Microsservico.Estoque")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9eba0de7734f11e2e3b894d006412c315299c169")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+869b9a5b84ca3908389f6a6dc70166e73853a0bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("Microsservico.Estoque")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Microsservico.Estoque")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

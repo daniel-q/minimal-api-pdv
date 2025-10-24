@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
+using System.Text.Json.Serialization;
 using Microsoft.EntityFrameworkCore;
 
 namespace Microsservico.Estoque.Dominio.Entidades;
@@ -18,5 +19,6 @@ public class Grupo
     [StringLength(256)]
     public string? Descricao { get; set; }
 
+    [JsonIgnore] 
     public ICollection<Produto> Produtos { get; set; } = [];
 }

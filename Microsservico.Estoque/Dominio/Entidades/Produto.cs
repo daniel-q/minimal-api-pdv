@@ -25,4 +25,22 @@ public class Produto
     public bool Ativo { get; set; }
     public DateTime CriadoEm { get; set; } = DateTime.UtcNow;
     public DateTime? AtualizadoEm { get; set; }
+
+    public void EntradaEstoque(int quantidade)
+    {
+        if (quantidade <= 0)
+            throw new ArgumentException("A quantidade de entrada deve ser maior que zero.");
+
+        EstoqueAtual += quantidade;
+    }
+    public void SaidaEstoque(int quantidade)
+    {
+        if (quantidade <= 0)
+            throw new ArgumentException("A quantidade de saída deve ser maior que zero.");
+
+        if (EstoqueAtual < quantidade)
+            throw new InvalidOperationException($"Estoque insuficiente. Atual: {EstoqueAtual}, Solicitado: {quantidade}");
+
+        EstoqueAtual -= quantidade;
+    }
 }

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "6UIb18qQHT2YA2VhqIGUvkmtK5KtryTG4GbFzmtUHF0=",
+  "Source": "Microsservico.Estoque",
+  "BasePath": "_content/Microsservico.Estoque",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
